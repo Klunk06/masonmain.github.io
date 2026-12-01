@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+    <link rel="stylesheet" href="CSSfiles/PortfolioStyleSheet.css">
+    <link rel="stylesheet" href="CSSfiles/3dArt.css">
+    <title>Mason Main's 3d Art</title>    
+</head>
+<body>
+    <div class="page-container">
+    <header>
+        <div class="flexbox"><h1><a href="Index.html">Mason Main</a></h1></div>
+    <div class="flexRow">
+                <a href="#">Bio</a>
+                <div class="dropdown">
+                    <button class="dropbtn">Projects</button>
+                    <div class="dropdown-content">
+                        <a href="3dArtPage.html">3d Art</a>
+                        <a href="https://klunk06.itch.io/mari-nett" target="_blank">Mari & Nett</a>
+                        <a href="https://spacejackk.itch.io/puzzession" target="_blank">Puzzession</a>                                                                                                     
+                    </div>
+                </div>
+    </div>
+    </header>
+    <div class="main-content">
+        <div> <!-- Bat 3d Model -->
+            <button command="show-modal" commandfor="bat-modal">
+                <img src="Images/Bat.png">
+            </button>
+            <dialog id="bat-modal" class="model">
+                <model-viewer src="3dAssets/batsubstancepaint.glb" alt="Textured 3D model from Substance 3D Painter"ar ar-modes="webxr scene-viewer quick-look" camera-controls auto-rotate></model-viewer>
+        <button command="close" commandfor="bat-modal">Close</button></dialog></div>
+
+
+    </div> <!-- End of Main Content-->
+    <footer>
+        <h3>Itch Page: <a href="https://klunk06.itch.io/" target="_blank">Klunk06.itch.io</a></h3>
+        <h3>LinkedIn: <a href="https://www.linkedin.com/in/mason-main-1a8046332/" target="_blank">Mason Main on LinkedIn</a></h3>
+    </footer>
+    </div>
+</body>
+</html>

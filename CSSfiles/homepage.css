@@ -1,0 +1,51 @@
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(calc(-100% - var(--gap)));
+    }
+}
+#nameplate {
+    border: 3px solid black;
+    --gap: 2rem;
+    background-color: white;
+    text-align: left;
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    gap: var(--gap);
+}
+#nameplate h1 {
+    flex-shrink: 0;
+    display: flex;
+    justify-content: space-around;
+    gap: var(--gap);
+    min-width: 100%;
+    margin: 0px;
+    padding: 0px;
+    font-size: 4em; 
+    animation: scroll 5s linear infinite;
+    animation-direction: reverse;
+    font-family: "Bitcount Prop Double";
+}
+
+div.scroll-container {
+    background-color: #5BB124;
+    overflow: auto;
+    white-space: nowrap;
+    padding: 10px;
+    display:flex;
+
+}
+div.scroll-container img {
+    padding: 10px;
+    height: 100%;
+    width:100%;
+    object-fit: cover;
+    display:block;
+}
