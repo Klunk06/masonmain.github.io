@@ -26,15 +26,26 @@
     </div>
     </header>
     <div class="main-content">
+        <div class="flexRow">
         <div> <!-- Bat 3d Model -->
             <button command="show-modal" commandfor="bat-modal">
                 <img src="Images/Bat.png">
             </button>
             <dialog id="bat-modal" class="model">
                 <model-viewer src="3dAssets/batsubstancepaint.glb" alt="Textured 3D model from Substance 3D Painter"ar ar-modes="webxr scene-viewer quick-look" camera-controls auto-rotate></model-viewer>
-        <button command="close" commandfor="bat-modal">Close</button></dialog></div>
+                <h2 class="center-aligned">Model of a D&D character</h2>
+                <h2 class="center-aligned">Made in 3d character sculpting class</h2>
+                <h2 class="center-aligned">October 2026</h2>
+                <button command="close" commandfor="bat-modal">Close</button></dialog></div>
+        <div> <!-- More 3d Models -->
+            <button command="show-modal" commandfor="3d-model-modal">
+                <h2>More Coming Soon!</h2>
+            </button>
+            <dialog id="3d-model-modal" class="model">
+                <model-viewer src="3dAssets/batsubstancepaint.glb" alt="Textured 3D model from Substance 3D Painter"ar ar-modes="webxr scene-viewer quick-look" camera-controls auto-rotate></model-viewer>
+        <button command="close" commandfor="3d-model-modal">Close</button></dialog></div>
 
-
+    </div>
     </div> <!-- End of Main Content-->
     <footer>
         <h3>Itch Page: <a href="https://klunk06.itch.io/" target="_blank">Klunk06.itch.io</a></h3>
